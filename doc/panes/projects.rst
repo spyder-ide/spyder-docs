@@ -62,6 +62,10 @@ You can commit or browse a file, directory or the entire repository via the resp
 
 To use this functionality, the project must be located in a Git repository and the ``git`` and ``gitk`` commands must be on the system path.
 
+.. video:: /images/projects/projects-git.webm
+   :loop:
+   :alt: Spyder showing Git integration in the Project pane
+
 
 
 .. _panes-projects-related:
