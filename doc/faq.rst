@@ -429,10 +429,10 @@ Troubleshooting
 .. dropdown:: Q: How do I reset Spyder's scale factor if its interface is too big or too small to use?
    :name: troubleshooting-reset-hdpi
 
-   If a wrong scale factor makes Spyder unusable, you might not be able to change it in :menuselection:`Preferences --> Application --> Interface --> Screen resolution`.
+   If an extreme scale factor makes Spyder unusable, you might not be able to change it in :menuselection:`Preferences --> Application --> Interface --> Screen resolution`.
    On Spyder versions before 6.2, :ref:`reset all of Spyder's preferences <using-reset-prefs>` to fix this.
 
-   On Spyder 6.2 and later, you can instead reset only the :guilabel:`Screen resolution` options from the command line, keeping the rest of your preferences.
+   On Spyder 6.2 and later, you can instead reset just the :guilabel:`Screen resolution` options from the command line, keeping the rest of your preferences.
    If you installed Spyder with Conda or pip, run the following in your system terminal (Anaconda Prompt on Windows) after activating the environment Spyder is installed in:
 
    .. code-block:: shell
@@ -444,8 +444,8 @@ Troubleshooting
    On Windows, it is in :file:`envs/spyder-runtime/Scripts`, by default under :file:`%LOCALAPPDATA%/spyder-6`.
    On macOS, it is in :file:`envs/spyder-runtime/bin`, by default under :file:`~/Library/spyder-6`.
 
-   This resets those options, including any custom scale factor, to their defaults, shows a confirmation message, and exits without starting Spyder.
-   If Spyder is still open, close all its windows before starting it again, as otherwise it can restore the old scale factor when it closes.
+   This resets the high-DPI options (including any custom scale factor) to their defaults after a confirmation message, and exits without starting Spyder.
+   If Spyder is still open, close all its windows before running the command, as otherwise that copy of Spyder can restore the old scale factor when it closes.
    If that happens, close all its windows and run the command again.
 
 
