@@ -767,6 +767,24 @@ See the table in the <a class="reference internal" href="troubleshooting/common-
 <img alt="Spyder showing IPython Console with error staring the kernel due to an unsupported Spyder-Kernels version" src="_images/faq-kernel-error.webp" />
 <p class="sd-card-text">For more information, go to the <a class="reference internal" href="troubleshooting/common-illnesses.html#troubleshooting-common-kernel"><span class="std std-ref">Errores al iniciar el núcleo</span></a> section in the <a class="reference internal" href="troubleshooting/common-illnesses.html#troubleshooting-common"><span class="std std-ref">Problemas comunes</span></a> page of our troubleshooting guide.</p>
 </div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3" id="troubleshooting-reset-hdpi">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Q: How do I reset Spyder’s scale factor if its interface is too big or too small to use?</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">If an extreme scale factor makes Spyder unusable, you might not be able to change it in <span class="menuselection">Preferences ‣ Application ‣ Interface ‣ Screen resolution</span>.
+On Spyder versions before 6.2, <a class="reference internal" href="#using-reset-prefs"><span class="std std-ref">reset all of Spyder’s preferences</span></a> to fix this.</p>
+<p class="sd-card-text">On Spyder 6.2 and later, you can instead reset just the <span class="guilabel">Screen resolution</span> options from the command line, keeping the rest of your preferences.
+If you installed Spyder with Conda or pip, run the following in your system terminal (Anaconda Prompt on Windows) after activating the environment Spyder is installed in:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>spyder<span class="w"> </span>--reset-hdpi-settings
+</pre></div>
+</div>
+<p class="sd-card-text">Our <a class="reference internal" href="installation.html#install-standalone"><span class="std std-ref">standalone installers</span></a> only add the <code class="docutils literal notranslate"><span class="pre">spyder</span></code> command to the terminal on Linux.
+On Windows and macOS, run the <code class="docutils literal notranslate"><span class="pre">spyder</span></code> executable in your Spyder installation folder with <code class="docutils literal notranslate"><span class="pre">--reset-hdpi-settings</span></code> instead.
+On Windows, it is in <code class="file docutils literal notranslate"><span class="pre">envs/spyder-runtime/Scripts</span></code>, by default under <code class="file docutils literal notranslate"><span class="pre">%LOCALAPPDATA%/spyder-6</span></code>.
+On macOS, it is in <code class="file docutils literal notranslate"><span class="pre">envs/spyder-runtime/bin</span></code>, by default under <code class="file docutils literal notranslate"><span class="pre">~/Library/spyder-6</span></code>.</p>
+<p class="sd-card-text">This resets the high-DPI options (including any custom scale factor) to their defaults after a confirmation message, and exits without starting Spyder.
+If Spyder is still open, close all its windows before running the command, as otherwise that copy of Spyder can restore the old scale factor when it closes.
+If that happens, close all its windows and run the command again.</p>
+</div>
 </details></section>
 <section id="about-spyder">
 <span id="faq-about"></span><h2>Acerca de Spyder<a class="headerlink" href="#about-spyder" title="Link to this heading">#</a></h2>
