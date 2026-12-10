@@ -211,6 +211,10 @@ Run cell
 To run a cell, place your cursor inside it and use the :menuselection:`Run --> Run cell` menu item, its corresponding toolbar button or the :kbd:`Ctrl-Enter` / :kbd:`Cmd-Return` keyboard shortcut.
 Use :guilabel:`Run cell and advance` in the :guilabel:`Run` menu/toolbar or :kbd:`Shift-Enter` to jump to the next cell after running, useful for stepping through cells quickly.
 
+.. video:: /images/editor/editor-run-cells.webm
+   :loop:
+   :alt: Spyder's Editor pane, showing how to run cells
+
 
 .. _panes-editor-run-line:
 
@@ -370,7 +374,8 @@ You can hover over the name of an object for pop-up help, as :ref:`described in 
 Finally, if you type the name of a function, method or class constructor and then an open parenthesis, a calltip will pop up which shows the function's parameters as you type them, as well as a summary of its documentation.
 These features can be enabled and customized under :menuselection:`Preferences --> Completion and Linting --> Introspection`.
 
-
+.. image:: /images/editor/editor-introspection-preferences.webp
+   :alt: Spyder's preferences dialog, showing introspection features
 
 .. _panes-editor-shortcuts:
 
@@ -381,6 +386,8 @@ Keyboard shortcuts
 To view the Editor's primary keyboard shortcuts, consult its section under :menuselection:`Help --> Shortcuts Summary`.
 The full list can be browsed, searched and customized (on double-click) in :menuselection:`Preferences --> Keyboard shortcuts`.
 
+.. image:: /images/editor/editor-keyboard-shortcuts.webp
+   :alt: Spyder's preferences dialog, showing keyboard shortcuts
 
 
 .. _panes-editor-related:
