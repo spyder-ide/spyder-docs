@@ -377,6 +377,8 @@ These features can be enabled and customized under :menuselection:`Preferences -
 .. image:: /images/editor/editor-introspection-preferences.webp
    :alt: Spyder's preferences dialog, showing introspection features
 
+
+
 .. _panes-editor-shortcuts:
 
 ==================
@@ -388,6 +390,7 @@ The full list can be browsed, searched and customized (on double-click) in :menu
 
 .. image:: /images/editor/editor-keyboard-shortcuts.webp
    :alt: Spyder's preferences dialog, showing keyboard shortcuts
+
 
 
 .. _panes-editor-related:
