@@ -52,12 +52,16 @@ You can display all functions regardless of level in the call stack, sorted by :
 
 To filter calls to third-party packages outside your own code, use the :guilabel:`Hide calls to external libraries` button.
 
+.. video:: /images/profiler/profiler-external.webm
+   :loop:
+   :alt: Spyder Profiler pane, showing showing how to hide calls to external libraries
+
 Right-click any function to show every other function that calls or is called by it.
 You can restore the default view with the :guilabel:`Show functions or modules called by the root item` toolbar button.
 
-.. video:: /images/profiler/profiler-external.webm
+.. video:: /images/profiler/profiler-function-calling.webm
    :loop:
-   :alt: Spyder Profiler pane, showing showing functions or modules called by the root item
+   :alt: Spyder Profiler pane, showing functions that call or are called by another
 
 To find a specific function, click the :guilabel:`Search` button and type its name into the field that is displayed at the bottom of the pane.
 
