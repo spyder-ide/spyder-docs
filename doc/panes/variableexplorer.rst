@@ -49,7 +49,6 @@ Strings
 When a string variable is longer than forty characters, you can double-click it to see its value in a text editor to modify it more easily.
 
 .. image:: /images/variable_explorer/variable-explorer-text-long.webp
-   :width: 500
    :alt: Variable Explorer text editor, displaying a long string in a window
 
 
@@ -148,7 +147,6 @@ The options ("hamburger") menu in the top right of the Variable Explorer pane al
 It also allows you to display the min and max of NumPy arrays instead of a preview of their values.
 
 .. image:: /images/variable_explorer/variable-explorer-array-min-max.webp
-   :width: 500
    :alt: Variable Explorer showing max and min values of numpy array
 
 
@@ -203,7 +201,7 @@ These include renaming, removing or editing existing variables, as well as a :gu
    :alt: Variable Explorer showing duplicating a variable
 
 Furthermore, you can copy and paste the value of a variable, saving it in the Variable Explorer with any name that you choose.
-This allows you to change the type of the variable that you are pasting which can be very useful, allowing you to, for example, easily copy the elements of a list into an array.
+This allows you to change the type of the variable that you are pasting which can be very useful, allowing you to, for example, easily copy the elements of a string into an array.
 
 .. video:: /images/variable_explorer/variable-explorer-copy-paste.webm
    :loop:
