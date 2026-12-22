@@ -10,7 +10,7 @@ Spyder's code analyzer is powered by the `Pylint <Pylint_>`__ backend, which can
 
 .. _Pylint: https://pylint.pycqa.org/
 
-.. image:: /images/pylint/code-analysis-standard.png
+.. image:: /images/pylint/code-analysis-standard.webp
    :alt: Spyder Pylint pane, showing numerous issues discovered in a file
 
 
@@ -27,23 +27,25 @@ If the Code Analysis pane is not visible, you can open it under :menuselection:`
 All standard checks are run by default.
 Click any detected issue to go directly to the line with the failed check in the :ref:`panes-editor`.
 
-.. image:: /images/pylint/code-analysis-editor.gif
+.. video:: /images/pylint/code-analysis-editor.webm
+   :loop:
    :alt: Spyder Pylint pane, showing running analysis and clicking failed check
 
 You can also manually enter the path of a file you'd like it to check in the path entry box in the pane's toolbar, which works with both individual scripts and whole Python packages (directories containing an :file:`__init__.py` file).
 
-.. image:: /images/pylint/code-analysis-file.gif
+.. video:: /images/pylint/code-analysis-file.webm
+   :loop:
    :alt: Spyder Pylint pane, showing running analysis browsing file
 
 Cancel analyzing a file with the :guilabel:`Stop` button, and in case the analysis were to fail, click the :guilabel:`Output` button to find out why.
 Otherwise, assuming Pylint succeeds, the :guilabel:`Output` will show the raw plain text analysis results on the selected file, allowing you to easily browse and copy/paste the full message names and descriptions.
 
-.. image:: /images/pylint/code-analysis-output.png
+.. image:: /images/pylint/code-analysis-output.webp
    :alt: Spyder Pylint pane, showing output
 
 Finally, you can click the dropdown arrow in the filename field to view results of previous analyses.
 
-.. image:: /images/pylint/code-analysis-history.png
+.. image:: /images/pylint/code-analysis-history.webp
    :alt: Spyder Pylint pane, showing history
 
 
@@ -56,12 +58,13 @@ Options menu
 
 The number of recent runs Spyder should remember can be customized in the :guilabel:`History...` dialog, available from the Code Analysis options (hamburger) menu in the top right of the pane.
 
-.. image:: /images/pylint/code-analysis-history-custom.gif
+.. image:: /images/pylint/code-analysis-history-custom.webp
    :alt: Spyder Pylint pane, customizing history dialog
 
 You can also expand or collapse one or all the sections in the pane by using the corresponding options in that menu.
 
-.. image:: /images/pylint/code-analysis-expand-collapse.gif
+.. video:: /images/pylint/code-analysis-expand-collapse.webm
+   :loop:
    :alt: Spyder Pylint pane, expanding and collapsing sections
 
 
@@ -79,7 +82,8 @@ For example, a directive might look like ``# pylint: disable=invalid-name``, or 
 
 .. _Pylint message names: https://pylint.pycqa.org/en/latest/user_guide/checkers/features.html#pylint-checkers-options-and-switches
 
-.. image:: /images/pylint/code-analysis-pylint-disable.gif
+.. video:: /images/pylint/code-analysis-pylint-disable.webm
+   :loop:
    :alt: Spyder Pylint pane, showing disabling a message locally
 
 Or, you can globally suppress specific messages and adjust other Pylint settings by editing the :file:`.pylintrc` configuration file in your user home folder.
@@ -88,7 +92,8 @@ For more details on configuring Pylint, see the `Pylint configuration documentat
 
 .. _Pylint configuration documentation:  https://pylint.pycqa.org/en/latest/user_guide/configuration/index.html
 
-.. image:: /images/pylint/code-analysis-pylint-file.gif
+.. video:: /images/pylint/code-analysis-pylint-file.webm
+   :loop:
    :alt: Spyder Pylint pane, disabling a message globally in the .pylintrc
 
 
