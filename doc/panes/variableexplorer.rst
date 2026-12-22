@@ -6,14 +6,14 @@ Variable Explorer
 
 The **Variable Explorer** allows you to interactively browse and manage the data and objects created by your code.
 
-.. video:: /images/variable_explorer/variable-explorer-execution.webm
-   :loop:
-   :alt: Spyder Variable Explorer execution with a variable of type list
+.. image:: /images/variable_explorer/variable-explorer-standard.webp
+   :alt: Spyder Variable Explorer, with a list of variables and their contents
 
 It shows the namespace contents (including all global objects, variables, class instances and more) of the currently selected :ref:`panes-console` session, and allows you to add, remove, and edit their values through a variety of GUI-based editors.
 
-.. image:: /images/variable_explorer/variable-explorer-standard.webp
-   :alt: Spyder Variable Explorer, with a list of variables and their contents
+.. video:: /images/variable_explorer/variable-explorer-execution.webm
+   :loop:
+   :alt: Spyder Variable Explorer execution with a variable of type list
 
 The Variable Explorer gives you information on the name, size, type and value of each object.
 To modify a scalar variable, like an number, string or boolean, simply double click it in the pane and type its new value.
